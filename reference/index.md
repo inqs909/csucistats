@@ -28,6 +28,8 @@
   : Extract model information for logistic regression
 - [`middle()`](http://www.inqs.info/csucistats/reference/middle.md) :
   Obtain the middle X Percent
+- [`model_info()`](http://www.inqs.info/csucistats/reference/model_info.md)
+  : Extract model information
 - [`num_by_cat_stats()`](http://www.inqs.info/csucistats/reference/num_by_cat_stats.md)
   : Obtain Numerical Statistics for a Continuous Variable by a
   Categorical Variable

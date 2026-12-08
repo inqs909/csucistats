@@ -9,6 +9,7 @@ You can install the development version of csucistats from
 [GitHub](https://github.com/inqs909/csucistats) with:
 
 ``` r
+
 install.packages('csucistats', 
                  repos = c('https://inqs909.r-universe.dev', 
                            'https://cloud.r-project.org'))
