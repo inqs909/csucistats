@@ -13,6 +13,7 @@ export(iterate)
 export(linear_model_info)
 export(logistic_model_info)
 export(middle)
+export(model_info)
 export(num_by_cat_stats)
 export(num_stats)
 export(props)
@@ -25,10 +26,14 @@ export(sse)
 export(top)
 export(unicorns)
 importFrom(remotes,install_github)
-importFrom(stats,IQR)
-importFrom(stats,median)
-importFrom(stats,quantile)
-importFrom(stats,sd)
-importFrom(stats,var)
-importFrom(utils,capture.output)
-importFrom(utils,install.packages)
+importFrom(stats,
+  IQR,
+  median,
+  quantile,
+  sd,
+  var
+)
+importFrom(utils,
+  capture.output,
+  install.packages
+)

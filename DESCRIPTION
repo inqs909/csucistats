@@ -17,6 +17,6 @@ Imports:
     remotes,
     statmod
 URL: https://www.inqs.info/csucistats/
-RoxygenNote: 7.3.2
 Suggests: 
     broom
+Config/roxygen2/version: 8.1.1
